@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.juniorbd2014.santware",
+        "sha256_cert_fingerprints": ["2E:D7:CA:99:97:CF:6A:9A:0A:8C:F9:4B:39:09:C3:11:A1:0D:11:7E:C9:8D:11:95:3B:65:BF:02:9C:80:8A:56"]
+      }
+    }]
+
